@@ -5,20 +5,9 @@
 
 # 2. TailwindCSS CLI 설치
 1. 터미널 실행 후 프로젝트 위치로 이동 (cd ../..)
-2. TailwindCSS CLI 설치:
-    1. `npm install -D tailwindcss` 입력
-    2. `npx tailwindcss init` 입력
-    3. root 디렉토리에 생성된 `tailwind.config.js` 파일에 하기 코드 삽입
-        ```
-        /** @type {import('tailwindcss').Config} */
-        module.exports = {
-          content: ["./src/**/*.{html,js,jsp}"],
-          theme: {
-            fontFamily: {
-          'notoSans': ['Noto Sans KR', 'sans-serif'],
-            },
-            extend: {},
-          },
-          plugins: [],
-        }
-        ```
+2. `npm install -D tailwindcss` 입력하여 설치
+
+# 3. 실행방법
+CLI 방법은 JSP파일 내 TailwindCSS 클래스 추가/수정/삭제시 반드시 컴파일 해주어야 한다.
+* 저장시 자동 컴파일: `npm run watch`
+* 수동 컴파일: `npm run build`
